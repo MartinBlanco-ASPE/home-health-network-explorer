@@ -1,0 +1,13 @@
+{
+  "release_date": "2026-11-23",
+  "study": "homehealth",
+  "name": "Home health",
+  "prefix": "HOME_HEALTH",
+  "repository": "MartinBlanco-ASPE/home-health-network-explorer",
+  "dataset": "hha-v1.0 / hha-citation-sankey-v1.0",
+  "source_dashboard_sha256": "b41039b6b1fbaef03b6775d2ddee3b1528ea884551f43f54b8491aec87371792",
+  "source_newline": "CRLF",
+  "scope": "Current separate dashboard, methods, aggregate classification explorer, derived display snapshot and inspectable classification rules. No original workbook, full narrative corpus, internal notes, or policy synthesis.",
+  "prior_release": "legacy/pre-2026-11-23/",
+  "statistics_scope": "All-years care-citation rows; current source-identifier counts; survey-group counts are not counts of PDF reports reviewed."
+}

@@ -1,0 +1,233 @@
+tag,section,paragraph_modal,tag_level,title,family,family_label,mapping_basis,plan_of_care_thread,citations,survey_groups,ccns,first_year,last_year
+G0808,484.80,484.80(h)(1)(i),Element,Onsite Supervisory Visit Every 14 Days,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,861,861,797,2018,2026
+G0798,484.80,484.80(g)(1),Standard,Home Health Aide Assignments And Duties,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,767,767,636,2018,2026
+G0800,484.80,484.80(g)(2),Element,Services Provided By Hh Aide,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,631,631,531,2018,2026
+G0818,484.80,484.80(h)(4)(i-vi),Element,Hh Aide Supervision Elements,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,185,185,167,2018,2026
+G0814,484.80,484.80(h)(2),Element,Non-Skilled Direct Observation Every 60 Days,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,170,170,159,2018,2026
+G0750,484.80,484.80,Condition,Home Health Aide Services,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,163,163,147,2018,2026
+G0804,484.80,484.80(g)(4),Element,Aides Are Members Of Interdisciplinary Team,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,125,125,117,2018,2026
+G0812,484.80,484.80(h)(1)(iii),Element,Direct Observation Every 12 Months;If Area Of Concern Is Noted,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,73,73,68,2018,2025
+G0802,484.80,484.80(g)(3),Element,Duties Of A Hh Aide,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,60,60,56,2018,2026
+G0806,484.80,484.80(h),Standard,Supervision Of Home Health Aides,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,38,38,38,2018,2024
+G0810,484.80,484.80(h)(1)(ii),Element,"If Concern Identified, Direct Observation",AIDE,"Aide and homemaker assignments, services and supervision",section default,no,15,15,14,2018,2025
+G0822,484.80,484.80(h)(5)(i),Element,Ensuring The Overall Quality Of Care Provided,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,7,7,7,2018,2023
+G0824,484.80,484.80(h)(5)(ii),Element,Supervising Hh Aide Services,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,5,5,5,2018,2023
+G0813,484.80,§484.80(h)(1)(iv),Standard,Basis And Scope,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,5,5,5,2024,2025
+G0828,484.80,484.80(i),Standard,Medicaid Personal Care Aide-Only Services,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,5,5,5,2018,2025
+G0820,484.80,484.80(h)(5),Element,Hh Aide Services Under Arrangement,AIDE,"Aide and homemaker assignments, services and supervision",section default,no,2,2,2,2023,2024
+G0514,484.55,484.55(a)(1),Element,Rn Performs Assessment,ASSESS,Patient assessment,section default,no,1085,1085,960,2018,2026
+G0706,484.75,484.75(b)(1),Element,Interdisciplinary Assessment Of The Patient,ASSESS,Patient assessment,tag override,no,612,612,527,2018,2026
+G0528,484.55,484.55(c)(1),Element,"Health, Psychosocial, Functional, Cognition",ASSESS,Patient assessment,section default,no,603,603,480,2018,2026
+G0520,484.55,484.55(b)(1),Element,5 Calendar Days After Start Of Care,ASSESS,Patient assessment,section default,no,345,345,315,2018,2026
+G0510,484.55,484.55,Condition,Comprehensive Assessment Of Patients,ASSESS,Patient assessment,section default,no,335,335,311,2018,2026
+G0546,484.55,"484.55(d)(1)(i,ii,iii)",Element,Last 5 Days Of Every 60 Days Unless:,ASSESS,Patient assessment,section default,no,298,298,270,2018,2026
+G0550,484.55,484.55(d)(3),Element,At Discharge,ASSESS,Patient assessment,section default,no,282,282,263,2018,2026
+G0548,484.55,484.55(d)(2),Element,Within 48 Hours Of The Patient'S Return,ASSESS,Patient assessment,section default,no,248,248,228,2018,2026
+G0544,484.55,484.55(d),Standard,Update Of The Comprehensive Assessment,ASSESS,Patient assessment,section default,no,217,217,197,2018,2026
+G0526,484.55,484.55(c),Standard,Content Of The Comprehensive Assessment,ASSESS,Patient assessment,section default,no,208,208,182,2018,2024
+G0534,484.55,484.55(c)(4),Element,Patient'S Needs,ASSESS,Patient assessment,section default,no,168,168,154,2018,2026
+G0530,484.55,484.55(c)(2),Element,"Strengths, Goals, And Care Preferences",ASSESS,Patient assessment,section default,no,116,116,109,2018,2026
+G0966,484.105,484.105(c)(4),Element,Assure Patient Needs Are Continually Assessed,ASSESS,Patient assessment,tag override,no,101,101,100,2018,2026
+G0512,484.55,484.55(a),Standard,Standard: Initial Assessment Visit.,ASSESS,Patient assessment,section default,no,90,90,88,2018,2024
+G0538,484.55,"484.55(c)(6)(i,ii)",Element,"Primary Caregiver(S), If Any",ASSESS,Patient assessment,section default,no,77,77,71,2018,2026
+G0518,484.55,484.55(b),Standard,Completion Of The Comprehensive Assessment,ASSESS,Patient assessment,section default,no,53,53,52,2018,2024
+G0516,484.55,484.55(a)(2),Element,Skilled Professional Performs Assessment,ASSESS,Patient assessment,section default,no,51,51,49,2018,2026
+G0522,484.55,484.55(b)(2),Element,Eligibility For Medicare Home Health Benefit,ASSESS,Patient assessment,section default,no,49,49,48,2018,2024
+G0532,484.55,484.55(c)(3),Element,Continuing Need For Home Care,ASSESS,Patient assessment,section default,no,44,44,43,2018,2026
+G0542,484.55,484.55(c)(8),Element,Incorporate Oasis Items,ASSESS,Patient assessment,section default,no,25,25,25,2018,2026
+G0524,484.55,484.55(b)(3),Element,Therapy Services Determine Eligibility,ASSESS,Patient assessment,section default,no,10,10,10,2018,2026
+G0540,484.55,484.55(c)(7),Element,The Patient'S Representative (If Any);,ASSESS,Patient assessment,section default,no,10,10,10,2018,2026
+G0608,484.60,484.60(d)(4),Element,Coordinate Care Delivery,COORD,Coordination of care and services,tag range: coordination of care,no,617,617,544,2018,2026
+G0606,484.60,484.60(d)(3),Element,Integrate All Services,COORD,Coordination of care and services,tag range: coordination of care,no,458,458,407,2018,2026
+G0602,484.60,484.60(d)(1),Element,Communication With All Physicians,COORD,Coordination of care and services,tag range: coordination of care,no,422,422,388,2018,2026
+G0962,484.105,484.105(c)(2) ,Element,Coordinate Patient Care,COORD,Coordination of care and services,tag override,no,141,141,138,2018,2026
+G0600,484.60,484.60(d),Standard,Coordination Of Care,COORD,Coordination of care and services,tag range: coordination of care,no,116,116,114,2018,2024
+G0604,484.60,484.60(d)(2),Element,Integrate All Orders,COORD,Coordination of care and services,tag range: coordination of care,no,103,103,101,2018,2026
+G0964,484.105,484.105(c)(3) ,Element,Coordinate Referrals;,COORD,Coordination of care and services,tag override,no,67,67,64,2018,2026
+G0710,484.75,484.75(b)(3),Element,Provide Services In The Plan Of Care,DELIVER,Delivery of ordered and planned services,tag override,yes,1670,1670,1400,2018,2026
+G0984,484.105,484.105(f)(2) ,Element,In Accordance With Current Clinical Practice,DELIVER,Delivery of ordered and planned services,tag override,yes,471,471,399,2018,2026
+G0436,484.50,484.50(c)(5),Element,Receive All Services In Plan Of Care,DELIVER,Delivery of ordered and planned services,tag override,yes,352,352,325,2018,2026
+G0982,484.105,484.105(f) ,Standard,Skilled Services Furnished,DELIVER,Delivery of ordered and planned services,tag override,yes,156,156,144,2018,2026
+G0986,484.105,484.105(g),Standard,Outpatient Therapy Services,DELIVER,Delivery of ordered and planned services,tag override,yes,3,3,3,2018,2022
+G0614,484.60,484.60(e)(1),Element,Visit Schedule,EDUCATE,Patient and caregiver education and written instructions,tag range: education and written instructions,no,412,412,374,2018,2026
+G0616,484.60,484.60(e)(2),Element,Patient Medication Schedule/Instructions,EDUCATE,Patient and caregiver education and written instructions,tag range: education and written instructions,no,387,387,355,2018,2026
+G0622,484.60,484.60(e)(5),Element,Name/Contact Information Of Clinical Manager,EDUCATE,Patient and caregiver education and written instructions,tag range: education and written instructions,no,324,324,299,2018,2026
+G0714,484.75,484.75(b)(5),Element,Patient And Caregiver Education,EDUCATE,Patient and caregiver education and written instructions,tag override,no,256,256,239,2018,2026
+G0610,484.60,484.60(d)(5),Element,Patients Receive Education And Training,EDUCATE,Patient and caregiver education and written instructions,tag range: education and written instructions,no,239,239,219,2018,2026
+G0612,484.60,484.60(e),Standard,Written Instructions To Patient Include:,EDUCATE,Patient and caregiver education and written instructions,tag range: education and written instructions,no,174,174,168,2018,2026
+G0618,484.60,484.60(e)(3),Element,Treatments And Therapy Services,EDUCATE,Patient and caregiver education and written instructions,tag range: education and written instructions,no,135,135,127,2018,2026
+G0620,484.60,484.60(e)(4),Element,Other Pertinent Instructions,EDUCATE,Patient and caregiver education and written instructions,tag range: education and written instructions,no,52,52,51,2018,2026
+G0712,484.75,484.75(b)(4),Element,"Patient, Caregiver, And Family Counseling",EDUCATE,Patient and caregiver education and written instructions,tag override,no,10,10,10,2018,2025
+G0948,484.105,484.105(b)(1)(ii) ,Element,Responsible For All Day-To-Day Operations,GOV,"Governance, administration, arrangements and legal compliance",section default,no,520,520,448,2018,2026
+G0940,484.105,484.105,Condition,Organization And Administration Of Services,GOV,"Governance, administration, arrangements and legal compliance",section default,no,483,483,435,2018,2026
+G0942,484.105,484.105(a),Standard,Governing Body,GOV,"Governance, administration, arrangements and legal compliance",section default,no,414,414,372,2018,2026
+G0954,484.105,484.105(b)(2),Element,Ensures Qualified Pre-Designated Person,GOV,"Governance, administration, arrangements and legal compliance",section default,no,224,224,213,2018,2026
+G0946,484.105,484.105(b)(1)(i),Element,Administrator Appointed By Governing Body,GOV,"Governance, administration, arrangements and legal compliance",section default,no,154,154,146,2018,2026
+G0958,484.105,484.105(c),Standard,Clinical Manager,GOV,"Governance, administration, arrangements and legal compliance",section default,no,137,137,127,2018,2026
+G0950,484.105,484.105(b)(1)(iii) ,Element,Ensure Clinical Manager Is Available,GOV,"Governance, administration, arrangements and legal compliance",section default,no,118,118,112,2018,2026
+G0860,484.100,484.100(b),Standard,Licensing,GOV,"Governance, administration, arrangements and legal compliance",section default,no,116,116,103,2018,2026
+G0978,484.105,484.105(e)(2)(i-iv),Element,Must Have A Written Agreement,GOV,"Governance, administration, arrangements and legal compliance",section default,no,97,97,92,2018,2026
+G0862,484.100,484.100(c)(1),Standard,Laboratory Services/Clia Waivers,GOV,"Governance, administration, arrangements and legal compliance",section default,no,62,62,60,2018,2026
+G0960,484.105,484.105(c)(1),Element,"Make Patient And Personnel Assignments,",GOV,"Governance, administration, arrangements and legal compliance",section default,no,59,59,57,2018,2026
+G0848,484.100,484.100,Condition,"Compliance With Federal, State, Local Law",GOV,"Governance, administration, arrangements and legal compliance",section default,no,58,58,57,2018,2026
+G0956,484.105,484.105(b)(3),Element,Available During All Operating Hours,GOV,"Governance, administration, arrangements and legal compliance",section default,no,57,57,55,2018,2026
+G0944,484.105,484.105(b)(1),Standard,Administrator Must:,GOV,"Governance, administration, arrangements and legal compliance",section default,no,47,47,47,2018,2024
+G0972,484.105,484.105(d)(1),Element,Report All Branch Locations To Sa,GOV,"Governance, administration, arrangements and legal compliance",section default,no,41,41,39,2018,2025
+G0980,484.105,484.105(e)(3) ,Element,Primary Hha Is Responsible For Patient Care,GOV,"Governance, administration, arrangements and legal compliance",section default,no,40,40,39,2018,2025
+G0974,484.105,484.105(d)(2),Element,Direct Support And Administrative Control,GOV,"Governance, administration, arrangements and legal compliance",section default,no,35,35,30,2018,2026
+G0852,484.100,484.100(a),Standard,Information To The State Survey Agency,GOV,"Governance, administration, arrangements and legal compliance",section default,no,33,33,32,2018,2024
+G0988,484.105,484.105(h) ,Standard,Institutional Planning,GOV,"Governance, administration, arrangements and legal compliance",section default,no,33,33,33,2018,2026
+G0976,484.105,484.105(e)(1),Standard,Services Under Arrangement,GOV,"Governance, administration, arrangements and legal compliance",section default,no,22,22,22,2018,2024
+G0850,484.100,484.100(a),Standard,Disclosure Of Ownership And Management Info.,GOV,"Governance, administration, arrangements and legal compliance",section default,no,20,20,20,2019,2026
+G0856,484.100,484.100(a)(2),Element,"Officer, A Director, Agent, Managing Employee",GOV,"Governance, administration, arrangements and legal compliance",section default,no,19,19,19,2018,2023
+G0325,484.1,§484.1,Condition,Basis And Scope,GOV,"Governance, administration, arrangements and legal compliance",section default,no,13,13,13,2024,2026
+G0858,484.100,484.100(a)(3),Element,Responsible For The Management Of The Hha,GOV,"Governance, administration, arrangements and legal compliance",section default,no,7,7,7,2019,2024
+G0970,484.105,484.105(d),Standard,Parent-Branch Relationship,GOV,"Governance, administration, arrangements and legal compliance",section default,no,7,7,7,2018,2022
+G0854,484.100,484.100(a)(1),Element,All Persons With Ownership Interest,GOV,"Governance, administration, arrangements and legal compliance",section default,no,2,2,2,2018,2020
+G0864,484.100,484.100(c)(2),Element,Referral Laboratory Must Be Certified,GOV,"Governance, administration, arrangements and legal compliance",section default,no,1,1,1,2024,2024
+G0682,484.70,484.70(a),Standard,Infection Prevention,INFECT,Infection prevention and control,section default,no,1932,1932,1566,2018,2026
+G0684,484.70,484.70(b)(1)(2),Standard,Infection Control,INFECT,Infection prevention and control,section default,no,729,729,643,2018,2026
+G0686,484.70,484.70(c),Standard,Infection Control Education,INFECT,Infection prevention and control,section default,no,288,288,268,2018,2026
+G0680,484.70,484.70,Condition,Infection Prevention And Control,INFECT,Infection prevention and control,section default,no,261,261,247,2018,2026
+G0687,484.70,484.70 (d)-(d)(3)(i-x),Standard,Covid-19 Vaccination Of Home Health Agency Staff,INFECT,Infection prevention and control,section default,no,184,184,183,2022,2023
+G0536,484.55,484.55(c)(5),Element,A Review Of All Current Medications,MEDS,"Medications, drugs, biologicals and equipment",tag override,no,2798,2798,2070,2018,2026
+G0372,484.45,484.45(a),Standard,Encoding And Transmitting Oasis,OASIS,OASIS data reporting (home health),section default,no,880,880,857,2018,2026
+G0374,484.45,484.45(b),Standard,Accuracy Of Encoded Oasis Data,OASIS,OASIS data reporting (home health),section default,no,220,220,200,2018,2026
+G0370,484.45,484.45,Condition,Reporting Oasis Information,OASIS,OASIS data reporting (home health),section default,no,49,49,48,2018,2026
+G0376,484.45,484.45(c) ,Standard,Transmittal Of Oasis Data,OASIS,OASIS data reporting (home health),section default,no,16,16,16,2018,2022
+G0378,484.45,484.45(c)(1) ,Element,Oasis Data Transmission Format,OASIS,OASIS data reporting (home health),section default,no,6,6,6,2018,2024
+G0350,484.40,484.40,Condition,Release Of Patient Identifiable Oasis Info.,OASIS,OASIS data reporting (home health),section default,no,6,6,6,2018,2026
+G0382,484.45,484.45(c)(2),Element,Transmit Data Using Compliant Software,OASIS,OASIS data reporting (home health),section default,no,4,4,4,2018,2025
+G0380,484.45,484.45(c)(2),Element,Successfully Transmit Test Data,OASIS,OASIS data reporting (home health),section default,no,3,3,3,2018,2019
+G0386,484.45,484.45(d),Standard,Data Format,OASIS,OASIS data reporting (home health),section default,no,2,2,2,2018,2024
+G0580,484.60,484.60(b)(1),Element,Only As Ordered By A Physician,ORDERS,Orders and physician/practitioner notification,tag override,yes,1676,1676,1415,2018,2026
+G0590,484.60,484.60(c)(1),Element,Promptly Alert Relevant Physician Of Changes,ORDERS,Orders and physician/practitioner notification,tag override,yes,1413,1413,1185,2018,2026
+G0578,484.60,484.60(b),Standard,Conformance With Physician Orders,ORDERS,Orders and physician/practitioner notification,tag override,yes,1087,1087,925,2018,2024
+G0718,484.75,484.75(b)(7),Element,Communication With Physicians,ORDERS,Orders and physician/practitioner notification,tag override,yes,559,559,500,2018,2026
+G0584,484.60,484.60(b)(3)(4),Element,Verbal Orders,ORDERS,Orders and physician/practitioner notification,tag override,yes,421,421,388,2018,2026
+G0582,484.60,484.60(b)(2),Element,Influenza And Pneumococcal Vaccines,ORDERS,Orders and physician/practitioner notification,tag override,yes,191,191,179,2018,2026
+G0574,484.60,484.60(a)(2)(i-xvi),Element,Plan Of Care Must Include The Following,PLAN,"Plan of care: content, development, review and revision",section default,yes,3378,3378,2446,2018,2026
+G0572,484.60,484.60(a)(1),Standard,Plan Of Care,PLAN,"Plan of care: content, development, review and revision",section default,yes,2410,2410,1920,2018,2026
+G0570,484.60,484.60,Condition,"Care Planning, Coordination, Quality Of Care",PLAN,"Plan of care: content, development, review and revision",section default,yes,745,745,654,2018,2026
+G0576,484.60,484.60(a)(3),Element,All Orders Recorded In Plan Of Care,PLAN,"Plan of care: content, development, review and revision",section default,yes,584,584,526,2018,2026
+G0588,484.60,484.60(c)(1),Element,"Reviewed, Revised By Physician Every 60 Days",PLAN,"Plan of care: content, development, review and revision",section default,yes,304,304,291,2018,2026
+G0592,484.60,484.60(c)(2),Element,Revised Plan Of Care,PLAN,"Plan of care: content, development, review and revision",section default,yes,261,261,246,2018,2026
+G0968,484.105,484.105(c)(5),Element,Assure Implementation Of Plan Of Care,PLAN,"Plan of care: content, development, review and revision",tag override,yes,163,163,152,2018,2026
+G0708,484.75,484.75(b)(2),Element,Development And Evaluation Of Plan Of Care,PLAN,"Plan of care: content, development, review and revision",tag override,yes,155,155,147,2018,2026
+G0586,484.60,484.60(c),Standard,Review And Revision Of The Plan Of Care,PLAN,"Plan of care: content, development, review and revision",section default,yes,124,124,116,2018,2024
+G0596,484.60,484.60(c)(3)(i),Element,Revisions Communicated To Patient And Mds,PLAN,"Plan of care: content, development, review and revision",section default,yes,56,56,55,2018,2026
+G0594,484.60,484.60(c)(3),Element,Plan Of Care Revisions Must Be Communicated,PLAN,"Plan of care: content, development, review and revision",section default,yes,11,11,11,2018,2024
+G0658,484.65,484.65(d)(1)(2),Standard,Performance Improvement Projects,QAPI,Quality assessment and performance improvement,section default,no,505,505,450,2018,2026
+G0642,484.65,"484.65(a)(1),(2)",Standard,Program Scope,QAPI,Quality assessment and performance improvement,section default,no,476,476,434,2018,2026
+G0640,484.65,484.65,Condition,Quality Assessment/Performance Improvement,QAPI,Quality assessment and performance improvement,section default,no,424,424,389,2018,2026
+G0644,484.65,"484.65(b)(1),(2),(3)",Standard,Program Data,QAPI,Quality assessment and performance improvement,section default,no,379,379,345,2018,2026
+G0660,484.65,484.65(e)(1)(2)(3)(4),Standard,Executive Responsibilities For Qapi,QAPI,Quality assessment and performance improvement,section default,no,351,351,325,2018,2026
+G0654,484.65,484.65(c)(2),Standard,Track Adverse Patient Events,QAPI,Quality assessment and performance improvement,section default,no,173,173,168,2018,2026
+G0646,484.65,484.65(c),Standard,Program Activities,QAPI,Quality assessment and performance improvement,section default,no,153,153,144,2018,2026
+G0720,484.75,484.75(b)(8),Element,Participate In The Hha'S Qapi Program;,QAPI,Quality assessment and performance improvement,tag override,no,111,111,106,2018,2026
+G0656,484.65,484.65(c)(3),Element,Improvements Are Sustained,QAPI,Quality assessment and performance improvement,section default,no,109,109,106,2018,2026
+G0648,484.65,484.65(c)(1)(i),Element,"High Risk, High Volume, Or Problem-Prone Area",QAPI,Quality assessment and performance improvement,section default,no,105,105,100,2018,2024
+G0650,484.65,484.65(c)(1)(ii),Element,"Incidence, Prevalence, Severity Of Problems",QAPI,Quality assessment and performance improvement,section default,no,59,59,59,2018,2024
+G0652,484.65,484.65(c)(1)(iii),Element,Activities Lead To An Immediate Correction,QAPI,Quality assessment and performance improvement,section default,no,50,50,50,2018,2023
+G1012,484.110,484.110(a)(1),Element,Required Items In Clinical Record,RECORDS,"Clinical records: content, authentication and protection",section default,no,759,759,695,2018,2026
+G1024,484.110,484.110(b),Standard,Authentication,RECORDS,"Clinical records: content, authentication and protection",section default,no,745,745,642,2018,2026
+G0716,484.75,484.75(b)(6),Element,Preparing Clinical Notes,RECORDS,"Clinical records: content, authentication and protection",tag override,no,693,693,583,2018,2026
+G1014,484.110,484.110(a)(2),Element,Interventions And Patient Response,RECORDS,"Clinical records: content, authentication and protection",section default,no,455,455,424,2018,2026
+G1008,484.110,484.110,Condition,Clinical Records,RECORDS,"Clinical records: content, authentication and protection",section default,no,198,198,185,2018,2026
+G1028,484.110,484.110(d),Standard,Protection Of Records,RECORDS,"Clinical records: content, authentication and protection",section default,no,174,174,163,2018,2026
+G1010,484.110,484.110(a),Standard,Contents Of Clinical Record,RECORDS,"Clinical records: content, authentication and protection",section default,no,168,168,155,2018,2024
+G1016,484.110,484.110(a)(3),Element,Goals In The Patient'S Plans Of Care,RECORDS,"Clinical records: content, authentication and protection",section default,no,59,59,57,2018,2026
+G1030,484.110,484.110(e),Standard,Retrieval Of Records,RECORDS,"Clinical records: content, authentication and protection",section default,no,38,38,38,2018,2026
+G1018,484.110,484.110(a)(4),Element,Contact Information For The Patient,RECORDS,"Clinical records: content, authentication and protection",section default,no,32,32,32,2018,2026
+G1026,484.110,484.110(c)(1)(2),Standard,Retention Of Records,RECORDS,"Clinical records: content, authentication and protection",section default,no,28,28,28,2018,2026
+G1020,484.110,484.110(a)(5),Element,Contact Info For Primary Care Practitioner,RECORDS,"Clinical records: content, authentication and protection",section default,no,9,9,9,2019,2026
+G0434,484.50,"484.50(c)(4)(i,ii,iii,iv,v,vi,vii,viii)",Element,Participate In Care,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,675,675,607,2018,2026
+G0446,484.50,"484.50(c)(10)(i,ii,iii,iv,v)",Element,Contact Info Federal/State-Funded Entities,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,313,313,295,2018,2026
+G0442,484.50,484.50(c)(8),Element,Written Notice For Non-Covered Care,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,302,302,287,2018,2026
+G0484,484.50,484.50(e)(1)(ii),Element,Document Complaint And Resolution,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,290,290,269,2018,2026
+G0414,484.50,484.50(a)(1)(ii),Element,Hha Administrator Contact Information,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,285,285,275,2018,2026
+G0444,484.50,484.50(c)(9),Element,State Toll Free Hh Telephone Hotline,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,282,282,272,2018,2026
+G0406,484.50,484.50,Condition,Condition Of Participation: Patient Rights.;Patient Rights,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,268,268,246,2018,2026
+G0440,484.50,"484.50(c)(7)(i, ii, iii, iv)",Element,Payment From Federally Funded Programs,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,252,252,237,2018,2026
+G0412,484.50,484.50(a)(1)(i),Element,Written Notice Of Patient'S Rights,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,194,194,191,2018,2026
+G0430,484.50,484.50(c)(2),Element,Be Free From Abuse,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,184,184,164,2018,2026
+G0478,484.50,484.50(e)(1)(i),Element,Investigate Complaints Made By Patient,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,168,168,157,2018,2026
+G0488,484.50,484.50(e)(2),Element,Immediate Reporting Of Abuse By All Staff,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,155,155,136,2018,2026
+G0418,484.50,484.50(a)(2),Element,Patient'S Or Legal Representative'S Signature,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,107,107,104,2018,2026
+G0422,484.50,484.50(a)(4),Element,Written Notice Within 4 Business Days,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,104,104,102,2018,2026
+G0432,484.50,484.50(c)(3),Element,Make Complaints To The Hha,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,97,97,95,2018,2026
+G0438,484.50,484.50(c)(6),Element,Have A Confidential Clinical Record,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,92,92,89,2018,2026
+G0480,484.50,484.50(e)(1)(i)(A),Element,Treatment Or Care,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,79,79,78,2018,2024
+G0410,484.50,484.50(a)(1),Element,Information To Patient,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,79,79,79,2018,2026
+G0450,484.50,484.50(c)(12),Element,Access To Auxiliary Aids And Language Service,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,66,66,64,2018,2026
+G0428,484.50,484.50(c)(1),Element,Property And Person Treated With Respect,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,63,63,59,2018,2026
+G0486,484.50,484.50(e)(1)(iii),Element,Protect Patient During Investigation,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,62,62,60,2018,2026
+G0416,484.50,484.50(a)(1)(iii),Element,Oasis Privacy Notice,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,57,57,56,2018,2026
+G0482,484.50,484.50(e)(1)(i)(B),Element,"Mistreatment, Neglect Or Abuse",RIGHTS,"Patient rights, notices, complaints and protection",section default,no,56,56,53,2018,2024
+G0490,484.50,"484.50(f)(1,2)",Standard,Accessibility,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,47,47,45,2018,2026
+G0476,484.50,484.50(e)(1),Standard,Investigation Of Complaints,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,41,41,37,2018,2024
+G0424,484.50,484.50(b)(1)(2)(3),Standard,Exercise Of Rights,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,30,30,30,2018,2025
+G0420,484.50,[Remove and Reserve Paragraph 484.50(a)(3)],Element,[Removed And Reserved],RIGHTS,"Patient rights, notices, complaints and protection",section default,no,21,21,21,2018,2019
+G0426,484.50,484.50(c),Standard,Rights Of The Patient,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,17,17,17,2018,2023
+G0448,484.50,484.50(c)(11),Element,Freedom From Discrimination Or Reprisal,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,14,14,13,2018,2025
+G0408,484.50,484.50(a),Standard,Notice Of Rights,RIGHTS,"Patient rights, notices, complaints and protection",section default,no,9,9,9,2018,2022
+G0700,484.75,484.75,Condition,Skilled Professional Services,SKILLED,Skilled and licensed professional services,section default,no,312,312,292,2018,2026
+G0702,484.75,484.75(a),Standard,Services By Skilled Professionals,SKILLED,Skilled and licensed professional services,section default,no,271,271,226,2018,2026
+G0704,484.75,484.75(b),Standard,Responsibilities Of Skilled Professionals,SKILLED,Skilled and licensed professional services,section default,no,206,206,199,2018,2026
+G0952,484.105,484.105(b)(1)(iv),Element,Ensure That Hha Employs Qualified Personnel,STAFF,"Staff qualifications, training, competency and supervision",tag override,no,294,294,273,2018,2026
+G0768,484.80,484.80(c)(1)(2)(3),Standard,Competency Evaluation,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,289,289,266,2018,2026
+G0726,484.75,484.75(c)(1),Element,Nursing Services Supervised By Rn,STAFF,"Staff qualifications, training, competency and supervision",tag range: supervision of skilled professional assistants,no,274,274,250,2018,2026
+G0774,484.80,484.80(d),Standard,12 Hours Inservice Every 12 Months,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,191,191,184,2018,2026
+G0728,484.75,484.75(c)(2),Element,"Rehab Services Supervised By Pt, Ot",STAFF,"Staff qualifications, training, competency and supervision",tag range: supervision of skilled professional assistants,no,74,74,73,2018,2026
+G0754,484.80,484.80(a)(1)(i-iv),Element,A Qualified Hh Aide Successfully Completed:,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,74,74,72,2018,2026
+G0772,484.80,484.80(c)(5),Element,Documentation Of Competency Evaluation,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,73,73,70,2018,2026
+G0722,484.75,484.75(b)(9),Element,Participate In Hha-Sponsored In-Service,STAFF,"Staff qualifications, training, competency and supervision",tag override,no,59,59,57,2018,2025
+G0724,484.75,484.75(c),Standard,Supervise Skilled Professional Assistants,STAFF,"Staff qualifications, training, competency and supervision",tag range: supervision of skilled professional assistants,no,53,53,53,2018,2026
+G0788,484.80,484.80(f)(3),Element,Org. Had Partial/Extended Survey,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,39,39,37,2019,2024
+G1052,484.115,484.115(a) ,Standard,Administrator,STAFF,"Staff qualifications, training, competency and supervision",section default,no,36,36,36,2018,2026
+G0760,484.80,484.80(b)(1),Element,Classroom And Supervised Practical Training,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,33,33,33,2018,2026
+G0766,484.80,484.80(b)(4),Element,Hha Maintains Documentation Of Training,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,32,32,31,2018,2026
+G0778,484.80,484.80(d)(2),Element,Documentation Of Inservice Training,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,31,31,29,2018,2026
+G0764,484.80,484.80(b)(3),Element,Hh Aide Training Program Topics,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,25,25,23,2018,2026
+G1060,484.115,484.115(e),Standard,Licensed Practical (Vocational) Nurse,STAFF,"Staff qualifications, training, competency and supervision",section default,no,19,19,18,2018,2025
+G0782,484.80,484.80(f),Standard,Eligible Training/Competency Evaluation Orgs.,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,18,18,17,2021,2026
+G1076,484.115,484.115(m),Standard,Social Worker,STAFF,"Staff qualifications, training, competency and supervision",section default,no,17,17,17,2018,2025
+G1072,484.115,484.115(k),Standard,Registered Nurse,STAFF,"Staff qualifications, training, competency and supervision",section default,no,16,16,16,2018,2025
+G1050,484.115,484.115,Condition,Personnel Qualifications,STAFF,"Staff qualifications, training, competency and supervision",section default,no,15,15,15,2018,2025
+G0762,484.80,484.80(b)(2),Element,Minimum Hours Of Training,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,13,13,12,2021,2026
+G1056,484.115,484.115(c),Standard,Clinical Manager,STAFF,"Staff qualifications, training, competency and supervision",section default,no,11,11,11,2018,2026
+G0752,484.80,484.80(a),Standard,Home Health Aide Qualifications,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,11,11,11,2018,2023
+G0786,484.80,484.80(f)(2),Element,Unqualified Hh Aide Providing Services,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,11,11,11,2018,2023
+G0730,484.75,484.75(c)(3),Element,Medical Social Services Supervised By Msw,STAFF,"Staff qualifications, training, competency and supervision",tag range: supervision of skilled professional assistants,no,9,9,9,2018,2025
+G0776,484.80,484.80(d)(1),Element,Inservice Training Supervised By Rn,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,8,8,8,2018,2025
+G1058,484.115,484.115(d),Standard,Home Health Aide,STAFF,"Staff qualifications, training, competency and supervision",section default,no,8,8,8,2018,2026
+G0826,484.80,484.80(h)(5)(iii),Element,Ensure Training/Competency Requirements,STAFF,"Staff qualifications, training, competency and supervision",tag override,no,7,7,7,2018,2023
+G1066,484.115,484.115(h),Standard,Physical Therapist,STAFF,"Staff qualifications, training, competency and supervision",section default,no,7,7,7,2018,2026
+G1068,484.115,484.115(i),Standard,Physical Therapist Assistant,STAFF,"Staff qualifications, training, competency and supervision",section default,no,4,4,4,2018,2021
+G0756,484.80,484.80(a)(2),Element,24 Consecutive Months Paid Service,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,4,4,4,2019,2025
+G1062,484.115,484.115(f),Standard,Occupational Therapist,STAFF,"Staff qualifications, training, competency and supervision",section default,no,4,4,4,2018,2023
+G1064,484.115,484.115(g),Standard,Occupational Therapy Assistant,STAFF,"Staff qualifications, training, competency and supervision",section default,no,3,3,3,2018,2024
+G1070,484.115,484.115(j),Standard,Physician,STAFF,"Staff qualifications, training, competency and supervision",section default,no,2,2,2,2024,2025
+G0792,484.80,484.80(f)(5),Element,Deficiencies That Endangered Health/Safety,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,1,1,1,2022,2022
+G0780,484.80,484.80(e),Standard,Instructor Qualifications,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,1,1,1,2024,2024
+G1078,484.115,484.115(n),Standard,Speech-Language Pathologist,STAFF,"Staff qualifications, training, competency and supervision",section default,no,1,1,1,2019,2019
+G0770,484.80,484.80(c)(4),Element,Unsatisfactory Competency Evaluation,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,1,1,1,2021,2021
+G0796,484.80,484.80(f)(7),Element,Violations Of Federal Or State Law:,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,1,1,1,2018,2018
+G0784,484.80,484.80(f)(1),Element,Noncompliance With Training Requirements,STAFF,"Staff qualifications, training, competency and supervision","tag range: aide qualifications, training and competency",no,1,1,1,2023,2023
+G1022,484.110,484.110(a)(6)(i-iii),Element,Discharge And Transfer Summaries,TRANSITION,"Discharge, transfer and transitions",tag override,no,1387,1387,1141,2018,2026
+G0598,484.60,484.60(c)(3)(ii),Element,Discharge Plans Communication,TRANSITION,"Discharge, transfer and transitions",tag override,no,157,157,145,2018,2026
+G0564,484.58,484.58(b)(1),Standard,Discharge Or Transfer Summary Content,TRANSITION,"Discharge, transfer and transitions",section default,no,152,152,141,2020,2026
+G0464,484.50,484.50(d)(5)(i),Element,Advise The Patient Of Discharge For Cause,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,139,139,132,2018,2026
+G0454,484.50,484.50(d)(1),Element,Hha Can No Longer Meet The Patient'S Needs,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,117,117,112,2018,2026
+G0468,484.50,484.50(d)(5)(iii),Element,Provide Contact Info Other Services,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,106,106,102,2018,2026
+G0452,484.50,484.50(d),Standard,Transfer And Discharge,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,98,98,96,2018,2026
+G0466,484.50,484.50(d)(5)(ii),Element,Make Efforts To Resolve The Problem(S),TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,93,93,91,2018,2026
+G0470,484.50,484.50(d)(5)(iv),Element,Document Efforts To Resolve Problems,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,87,87,85,2018,2026
+G0460,484.50,484.50(d)(4),Element,Patient Refuses Services,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,68,68,68,2018,2026
+G0456,484.50,484.50(d)(2),Element,Patient/Payer Will No Longer Pay For Services,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,67,67,65,2018,2026
+G0462,484.50,484.50(d)(5),Element,Before Discharge For Cause Hha Must:,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,66,66,65,2018,2026
+G0562,484.58,484.58(a),Standard,Discharge Planning,TRANSITION,"Discharge, transfer and transitions",section default,no,61,61,58,2020,2026
+G0458,484.50,484.50(d)(3),Element,Outcomes/Goals Have Been Achieved,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,46,46,46,2018,2026
+G0560,484.58,484.58,Condition,Discharge Planning,TRANSITION,"Discharge, transfer and transitions",section default,no,30,30,29,2020,2026
+G0474,484.50,484.50(d)(7),Element,Hha Ceases To Operate,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,22,22,22,2018,2024
+G0472,484.50,484.50(d)(6),Element,Death Of Patient,TRANSITION,"Discharge, transfer and transitions",tag range: transfer and discharge rights,no,21,21,21,2018,2024

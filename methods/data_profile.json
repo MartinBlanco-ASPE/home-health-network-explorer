@@ -1,0 +1,211 @@
+{
+  "study": "homehealth",
+  "source_rows": 94856,
+  "citations": 54377,
+  "surveys": 11489,
+  "agencies": 6122,
+  "sections": [
+    "484.1",
+    "484.40",
+    "484.45",
+    "484.50",
+    "484.55",
+    "484.58",
+    "484.60",
+    "484.65",
+    "484.70",
+    "484.75",
+    "484.80",
+    "484.100",
+    "484.105",
+    "484.110",
+    "484.115"
+  ],
+  "tags": 232,
+  "first_date": "2018-01-17",
+  "last_date": "2026-10-02",
+  "years": {
+    "2018": {
+      "citations": 8641,
+      "surveys": 1662,
+      "agencies": 1587
+    },
+    "2019": {
+      "citations": 8845,
+      "surveys": 1706,
+      "agencies": 1613
+    },
+    "2020": {
+      "citations": 3988,
+      "surveys": 884,
+      "agencies": 828
+    },
+    "2021": {
+      "citations": 5843,
+      "surveys": 1275,
+      "agencies": 1197
+    },
+    "2022": {
+      "citations": 6614,
+      "surveys": 1449,
+      "agencies": 1361
+    },
+    "2023": {
+      "citations": 5760,
+      "surveys": 1215,
+      "agencies": 1138
+    },
+    "2024": {
+      "citations": 5611,
+      "surveys": 1270,
+      "agencies": 1200
+    },
+    "2025": {
+      "citations": 5708,
+      "surveys": 1229,
+      "agencies": 1162
+    },
+    "2026": {
+      "citations": 3367,
+      "surveys": 799,
+      "agencies": 756
+    }
+  },
+  "survey_types": {
+    "Recertification": {
+      "citations": 35503,
+      "surveys": 7473,
+      "agencies": 4751
+    },
+    "Complaint": {
+      "citations": 8886,
+      "surveys": 2393,
+      "agencies": 1620
+    },
+    "Complaint, Recertification": {
+      "citations": 4319,
+      "surveys": 580,
+      "agencies": 494
+    },
+    "Focused Infection Control, Other-Fed, Recertification": {
+      "citations": 2527,
+      "surveys": 436,
+      "agencies": 428
+    },
+    "Complaint, Focused Infection Control, Other-Fed": {
+      "citations": 449,
+      "surveys": 141,
+      "agencies": 131
+    },
+    "Recertification, Sample Validation": {
+      "citations": 746,
+      "surveys": 119,
+      "agencies": 119
+    },
+    "Focused Infection Control, Recertification": {
+      "citations": 537,
+      "surveys": 99,
+      "agencies": 95
+    },
+    "Initial Certification": {
+      "citations": 430,
+      "surveys": 80,
+      "agencies": 77
+    },
+    "Focused Infection Control, Other-Fed": {
+      "citations": 73,
+      "surveys": 50,
+      "agencies": 50
+    },
+    "Complaint, Sample Validation": {
+      "citations": 263,
+      "surveys": 32,
+      "agencies": 32
+    },
+    "Complaint, Focused Infection Control, Other-Fed, Recertification": {
+      "citations": 233,
+      "surveys": 25,
+      "agencies": 24
+    },
+    "Other-Fed, Recertification": {
+      "citations": 78,
+      "surveys": 16,
+      "agencies": 16
+    },
+    "Complaint, Focused Infection Control, Recertification": {
+      "citations": 100,
+      "surveys": 15,
+      "agencies": 13
+    },
+    "Complaint, Other-Fed": {
+      "citations": 40,
+      "surveys": 8,
+      "agencies": 7
+    },
+    "Other-Fed": {
+      "citations": 62,
+      "surveys": 8,
+      "agencies": 8
+    },
+    "Complaint, Focused Infection Control": {
+      "citations": 13,
+      "surveys": 5,
+      "agencies": 5
+    },
+    "Complaint, Recertification, Sample Validation": {
+      "citations": 55,
+      "surveys": 5,
+      "agencies": 5
+    },
+    "Complaint, Other-Fed, Recertification": {
+      "citations": 51,
+      "surveys": 1,
+      "agencies": 1
+    },
+    "Focused Infection Control": {
+      "citations": 1,
+      "surveys": 1,
+      "agencies": 1
+    },
+    "Initial Certification, Other-Fed": {
+      "citations": 6,
+      "surveys": 1,
+      "agencies": 1
+    },
+    "Other-Fed, Recertification, Sample Validation": {
+      "citations": 5,
+      "surveys": 1,
+      "agencies": 1
+    }
+  },
+  "groups_with_multiple_types": 0,
+  "groups_with_multiple_years": 0,
+  "levels": {
+    "Condition": 3360,
+    "Standard": 15408,
+    "Element": 35609
+  },
+  "requirement_categories": 17,
+  "failure_types": 12,
+  "care_areas": 26,
+  "uncertainty_flag_rows": 2,
+  "mapping_basis": {
+    "section default": 157,
+    "tag override": 27,
+    "tag range": 48
+  },
+  "input_sha256": {
+    "backend\\phase2\\authoritative\\hha-citation-sankey-v1.0\\manifest.json": "939e84772863d1d8535f25dc584453f6eb53469808f93614fb6b3940d806bf77",
+    "backend\\phase2\\authoritative\\hha-v1.0\\manifest.json": "0111371f037511088279b4bc69c2c6268acc5549d49afaa11935d632b4e242cf",
+    "backend\\phase2\\prototypes\\claude_two_layer_2026_11_17\\inputs\\tag_layer.csv": "bb5842998eb266d77e8ec43a0aa9d9ec83c8a65897f2689bcd5f960e3966d203",
+    "backend\\phase2\\audit\\corpus_summary.json": "6d95352b53f4130fe89c4b7b0438d8a5ecf2d2659fc3ebb85c1d62c983ab6c09"
+  },
+  "counting_rules": "Existing study-specific group IDs, years, source CCNs and exact Survey Type combinations; no recoding.",
+  "source_buckets": {
+    "care_findings": 54377,
+    "context_and_exclusions": 20929,
+    "emergency_preparedness": 18943,
+    "life_safety_auxiliary": 0,
+    "review_required": 607
+  }
+}

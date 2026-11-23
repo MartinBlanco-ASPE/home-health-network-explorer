@@ -1,0 +1,240 @@
+{
+  "family": {
+    "AIDE": {
+      "short": "Aide",
+      "full": "Aide and homemaker assignments, services and supervision"
+    },
+    "ASSESS": {
+      "short": "Assessment",
+      "full": "Patient assessment"
+    },
+    "COORD": {
+      "short": "Coordination",
+      "full": "Coordination of care and services"
+    },
+    "DELIVER": {
+      "short": "Delivery",
+      "full": "Delivery of ordered and planned services"
+    },
+    "EDUCATE": {
+      "short": "Education",
+      "full": "Patient and caregiver education and written instructions"
+    },
+    "GOV": {
+      "short": "Governance",
+      "full": "Governance, administration, arrangements and legal compliance"
+    },
+    "INFECT": {
+      "short": "Infection",
+      "full": "Infection prevention and control"
+    },
+    "MEDS": {
+      "short": "Medications",
+      "full": "Medications, drugs, biologicals and equipment"
+    },
+    "OASIS": {
+      "short": "OASIS",
+      "full": "OASIS data reporting (home health)"
+    },
+    "ORDERS": {
+      "short": "Orders",
+      "full": "Orders and physician/practitioner notification"
+    },
+    "PLAN": {
+      "short": "Plan of care",
+      "full": "Plan of care: content, development, review and revision"
+    },
+    "QAPI": {
+      "short": "QAPI",
+      "full": "Quality assessment and performance improvement"
+    },
+    "RECORDS": {
+      "short": "Records",
+      "full": "Clinical records: content, authentication and protection"
+    },
+    "RIGHTS": {
+      "short": "Rights",
+      "full": "Patient rights, notices, complaints and protection"
+    },
+    "SKILLED": {
+      "short": "Skilled services",
+      "full": "Skilled and licensed professional services"
+    },
+    "STAFF": {
+      "short": "Staff",
+      "full": "Staff qualifications, training, competency and supervision"
+    },
+    "TRANSITION": {
+      "short": "Transitions",
+      "full": "Discharge, transfer and transitions"
+    }
+  },
+  "care": {
+    "plan_of_care": {
+      "short": "Plan of care",
+      "full": "Plan of care content and revision"
+    },
+    "orders_physician": {
+      "short": "Orders/physician",
+      "full": "Orders and physician/practitioner role"
+    },
+    "visits_services": {
+      "short": "Visits/services",
+      "full": "Visits, service frequency and availability"
+    },
+    "care_coordination": {
+      "short": "Coordination",
+      "full": "Care coordination and communication"
+    },
+    "patient_education": {
+      "short": "Education",
+      "full": "Patient and caregiver education"
+    },
+    "assessment": {
+      "short": "Assessment",
+      "full": "Assessment and OASIS assessment content"
+    },
+    "oasis_reporting": {
+      "short": "OASIS reporting",
+      "full": "OASIS data reporting"
+    },
+    "therapy_services": {
+      "short": "Therapy/social work",
+      "full": "Therapy and social work services"
+    },
+    "aide_services": {
+      "short": "Aide services",
+      "full": "Aide and homemaker services"
+    },
+    "staff_personnel": {
+      "short": "Staff/personnel",
+      "full": "Staff qualifications, training, supervision and personnel"
+    },
+    "medications": {
+      "short": "Medications",
+      "full": "Medications, drugs and pharmacy"
+    },
+    "infection": {
+      "short": "Infection control",
+      "full": "Infection prevention practice and program"
+    },
+    "records_documentation": {
+      "short": "Records",
+      "full": "Clinical records and documentation"
+    },
+    "rights_information": {
+      "short": "Rights/notices",
+      "full": "Patient rights, notices, complaints and confidentiality"
+    },
+    "discharge_transfer": {
+      "short": "Discharge/transfer",
+      "full": "Discharge, transfer and transitions"
+    },
+    "qapi_quality": {
+      "short": "QAPI/quality",
+      "full": "QAPI and quality data"
+    },
+    "governance_admin": {
+      "short": "Governance/admin",
+      "full": "Governance, administration, contracts and legal compliance"
+    },
+    "wound_skin": {
+      "short": "Wounds/skin",
+      "full": "Wounds, pressure injuries and skin"
+    },
+    "falls_safety": {
+      "short": "Falls/safety",
+      "full": "Falls, safety, abuse and emergencies"
+    },
+    "devices_equipment": {
+      "short": "Devices/equipment",
+      "full": "Devices, equipment and supplies"
+    },
+    "vital_signs_monitoring": {
+      "short": "Vital signs",
+      "full": "Vital signs, weights and clinical parameters"
+    },
+    "pain_symptoms": {
+      "short": "Pain/symptoms",
+      "full": "Pain and symptom management"
+    },
+    "nutrition_hydration": {
+      "short": "Nutrition",
+      "full": "Nutrition, diet and hydration"
+    },
+    "hospice_idg_services": {
+      "short": "IDG services (review)",
+      "full": "Hospice IDG, counseling, bereavement, spiritual and volunteer services"
+    },
+    "inpatient_facility": {
+      "short": "Inpatient/facility",
+      "full": "Inpatient, respite and facility-resident care"
+    },
+    "eligibility_election": {
+      "short": "Eligibility",
+      "full": "Hospice eligibility, election and certification"
+    },
+    "other": {
+      "short": "Other",
+      "full": "No care-area keyword found"
+    },
+    "uncertain_idg": {
+      "short": "Uncertain (IDG wording)",
+      "full": "Care area uncertain: the summary names the IDG as the actor (\"the IDG ensures that...\"), so the rule read the actor as the subject"
+    }
+  },
+  "failure": {
+    "rights_information": {
+      "short": "Rights/info not given",
+      "full": "Patient rights, notices or information not provided"
+    },
+    "not_timely": {
+      "short": "Not timely",
+      "full": "Not done on time or at the required frequency"
+    },
+    "not_as_ordered": {
+      "short": "Not as ordered",
+      "full": "Not done as ordered or as the plan of care specified"
+    },
+    "orders_authorization": {
+      "short": "Orders/signatures missing",
+      "full": "Orders, signatures or consent not obtained"
+    },
+    "program_policy": {
+      "short": "Program/policy",
+      "full": "Program, policy or oversight not established, maintained or effective"
+    },
+    "staff_competency": {
+      "short": "Staff competency",
+      "full": "Staff qualification, training, competency or supervision not ensured"
+    },
+    "not_communicated": {
+      "short": "Not communicated",
+      "full": "Not communicated, reported or coordinated"
+    },
+    "not_reviewed_updated": {
+      "short": "Not reviewed/updated",
+      "full": "Not reviewed, revised or updated"
+    },
+    "not_documented": {
+      "short": "Not documented",
+      "full": "Not documented"
+    },
+    "missing_content": {
+      "short": "Missing content",
+      "full": "Required content missing or inaccurate (plan, assessment, record, form)"
+    },
+    "incorrect_practice": {
+      "short": "Done incorrectly",
+      "full": "Done incorrectly or not to accepted standards"
+    },
+    "not_done": {
+      "short": "Not done",
+      "full": "Not done or not provided"
+    },
+    "other": {
+      "short": "Other",
+      "full": "No failure keyword found"
+    }
+  }
+}
