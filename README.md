@@ -2,7 +2,7 @@
 
 [Open dashboard](https://martinblanco-aspe.github.io/home-health-network-explorer/) · [Care area classification](https://martinblanco-aspe.github.io/home-health-network-explorer/classification.html) · [Methods & limits](https://martinblanco-aspe.github.io/home-health-network-explorer/methodology.html)
 
-Updated November 23, 2026. This dashboard describes care-related findings in CMS Quality, Certification and Oversight Reports (QCOR) citation records. It shows which requirements were cited, which care topics appear together, and the failure patterns reported within each primary care area. Hospice is maintained as a separate study; observations are not joined across studies.
+Updated November 24, 2026. This dashboard describes care-related findings in CMS Quality, Certification and Oversight Reports (QCOR) citation records. It shows which requirements were cited, which care topics appear together, and the failure patterns reported within each primary care area. Hospice is maintained as a separate study; observations are not joined across studies.
 
 ## Explore the dashboard
 
@@ -24,11 +24,11 @@ The multiple-year filter applies to the dashboard charts and examples. The stand
 | Source-cited regulation sections | 15 |
 | Distinct deficiency tags | 232 |
 | Requirement categories | 17 |
-| Named care-area categories | 26, plus Other and the separate uncertainty handling |
+| Named care-area categories | 25, plus Other |
 | Failure types | 12, plus Other |
 | Included survey dates | 2018-01-17 through 2026-10-02 |
 
-Survey groups use the study’s existing source identifiers. They are not a count of PDFs separately reviewed. Partial years and source coverage limit year-to-year comparisons. Full annual and exact survey-type counts are in [Methods & limits](https://martinblanco-aspe.github.io/home-health-network-explorer/methodology.html). Source dataset: `hha-v1.0 / hha-citation-sankey-v1.0`.
+Survey groups use the study’s existing source identifiers. They are not a count of PDFs separately reviewed. Partial years and source coverage limit year-to-year comparisons. Full annual and exact survey-type counts are in [Methods & limits](https://martinblanco-aspe.github.io/home-health-network-explorer/methodology.html). Source dataset: `hha-v1.0 / hha-citation-sankey-v1.1 / hha-care-area-network-v1.1 / hha-care-area-rules-v1.1`.
 
 ## NLP and classification algorithms
 
@@ -37,7 +37,7 @@ The classification uses **deterministic, rule-based natural language processing 
 1. **Normalize and extract text.** Existing rules clean whitespace, split sentences, locate deficiency cues such as “failed to” or “did not,” and extract the surveyor’s issue summary. They trim specified boilerplate, evidence framing and sample descriptions. This is summary extraction by rules, not generated summarization.
 2. **Map requirements.** Each deficiency tag inherits one requirement category from the existing section-based mapping, with specific tag, tag-range or paragraph exceptions. The [mapping table](methods/requirement_mapping.csv) preserves those assignments and their basis.
 3. **Match care areas.** Case-insensitive regular expressions match disclosed words and phrases in the issue text. A summary may match several areas. The primary care area generally follows the earliest matched topic, with fixed tie-breaking, governance/quality exceptions and existing fallback rules.
-4. **Match failure types.** Predefined regular expressions identify failure wording. Multiple patterns may match; a fixed check order chooses the primary type. “Other” retains unclassified records. Primary selection and uncertainty flags follow the existing code.
+4. **Match failure types.** Predefined regular expressions identify failure wording. Multiple patterns may match; a fixed check order chooses the primary type. “Other” retains unclassified records. Primary selection follows the disclosed study-specific rules; original wording flags remain backend trace fields.
 5. **Count associations.** Each care area and pair counts at most once per citation. Lift compares observed co-occurrence with an independence baseline. Positive pointwise mutual information (PPMI) summarizes association strength. Default network lines require at least 25 shared citations, lift ≥ 1.5, and selection among either endpoint’s four strongest qualifying PPMI neighbors.
 
 ```text
@@ -55,7 +55,7 @@ Zero marginals do not create a link. Network layout uses D3 force-based position
 
 The lexical classification does not use embeddings, semantic similarity, topic-model training or inferred synonym expansion. AI assistance in developing rules and reviewing selected material is separate from classifying the complete corpus with those fixed rules. Computational consistency does not establish independent human or clinical validation.
 
-Inspect [the citation rules](methods/citation_rules.py), [requirement mapping](methods/requirement_mapping.csv), [label definitions](methods/label_definitions.json), and [aggregate data profile](methods/data_profile.json). The [classification explorer](https://martinblanco-aspe.github.io/home-health-network-explorer/classification.html) shows the words and phrases behind the labels. The dashboard adds the existing IDG uncertainty flags and display handling documented in Methods & limits.
+Inspect [the frozen citation rules](methods/citation_rules.py), [the study-specific classifier](methods/classify_summary.py), [classification versions and IDG decisions](methods/classification_contract.json), [requirement mapping](methods/requirement_mapping.csv), [label definitions](methods/label_definitions.json), and [aggregate data profile](methods/data_profile.json). The [classification explorer](https://martinblanco-aspe.github.io/home-health-network-explorer/classification.html) shows the words and phrases behind the labels. Home health additionally applies the disclosed [care-area amendment](methods/homehealth_care_area_rules.py); hospice retains its adopted IDG services assignments.
 
 ## Interpretation and limits
 

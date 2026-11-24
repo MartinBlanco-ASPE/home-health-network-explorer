@@ -162,10 +162,6 @@
       "short": "Nutrition",
       "full": "Nutrition, diet and hydration"
     },
-    "hospice_idg_services": {
-      "short": "IDG services (review)",
-      "full": "Hospice IDG, counseling, bereavement, spiritual and volunteer services"
-    },
     "inpatient_facility": {
       "short": "Inpatient/facility",
       "full": "Inpatient, respite and facility-resident care"
@@ -177,10 +173,6 @@
     "other": {
       "short": "Other",
       "full": "No care-area keyword found"
-    },
-    "uncertain_idg": {
-      "short": "Uncertain (IDG wording)",
-      "full": "Care area uncertain: the summary names the IDG as the actor (\"the IDG ensures that...\"), so the rule read the actor as the subject"
     }
   },
   "failure": {

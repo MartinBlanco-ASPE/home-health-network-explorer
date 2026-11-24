@@ -1,0 +1,22 @@
+{
+  "study": "homehealth",
+  "frozen_rules_sha256": "bfef7d74bfdce2f89540a81e459fe6567e7f68fa62021599940a4ca6c06ea914",
+  "source_policy_assignments": "unchanged",
+  "counting": "One primary care area and failure type per citation; all-label topic associations overlap.",
+  "idg_display": "Adopted primary labels; backend wording flags do not remove or reassign citations.",
+  "foundation": "hha-v1.0",
+  "packages": {
+    "active_citation_sankey": {
+      "version": "hha-citation-sankey-v1.1",
+      "manifest_sha256": "77be5f96f46658a1bc6f5d3bfb847f56d07f0f8e75c22cc5b2bbfab877a2357a"
+    },
+    "active_care_area_network": {
+      "version": "hha-care-area-network-v1.1",
+      "manifest_sha256": "6dad427f0532e660815fb8adbfd09ab4371b26a1906c544990c849956d4518e4"
+    }
+  },
+  "care_rules_version": "hha-care-area-rules-v1.1",
+  "amendment_id": "HH-P2-AMEND-2026-11-24-IDG",
+  "amendment_rules_sha256": "53f311ef138b76924a7ba2dd6873e031d1dc46d619d875005c706d25c4215b32",
+  "idg_rule": "Home health retires hospice IDG as a care area. Team terms add care coordination; counseling adds patient education. Only former IDG primaries are selected again from remaining topic matches, with team-only coordination fallback. Hospice-only service words remain review flags."
+}

@@ -187,15 +187,15 @@
   },
   "requirement_categories": 17,
   "failure_types": 12,
-  "care_areas": 26,
-  "uncertainty_flag_rows": 2,
+  "care_areas": 25,
+  "uncertainty_flag_rows": 0,
   "mapping_basis": {
     "section default": 157,
     "tag override": 27,
     "tag range": 48
   },
   "input_sha256": {
-    "backend\\phase2\\authoritative\\hha-citation-sankey-v1.0\\manifest.json": "939e84772863d1d8535f25dc584453f6eb53469808f93614fb6b3940d806bf77",
+    "backend\\phase2\\authoritative\\hha-citation-sankey-v1.1\\manifest.json": "77be5f96f46658a1bc6f5d3bfb847f56d07f0f8e75c22cc5b2bbfab877a2357a",
     "backend\\phase2\\authoritative\\hha-v1.0\\manifest.json": "0111371f037511088279b4bc69c2c6268acc5549d49afaa11935d632b4e242cf",
     "backend\\phase2\\prototypes\\claude_two_layer_2026_11_17\\inputs\\tag_layer.csv": "bb5842998eb266d77e8ec43a0aa9d9ec83c8a65897f2689bcd5f960e3966d203",
     "backend\\phase2\\audit\\corpus_summary.json": "6d95352b53f4130fe89c4b7b0438d8a5ecf2d2659fc3ebb85c1d62c983ab6c09"

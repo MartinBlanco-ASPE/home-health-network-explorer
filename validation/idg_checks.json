@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-24",
+  "study": "homehealth",
+  "status": "passed",
+  "source_dashboard_sha256": "fb1fa5939bddd97b08c3321deefd43d735c172206b95e77244ade05ff6c8d363",
+  "study_specific_payloads": true,
+  "no_idg_arrow_exclusions": true,
+  "retired_uncertainty_absent_from_active_codebook": true,
+  "standalone_classification_checked": true,
+  "local_http_browser_checks": 28,
+  "named_categories": 25,
+  "affected_named_records": 39,
+  "changed_primary_labels": 19,
+  "public_classifier_records_reconciled": 54377,
+  "idg_category_retired": true
+}
