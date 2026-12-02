@@ -2,17 +2,20 @@
 
 [Open dashboard](https://martinblanco-aspe.github.io/home-health-network-explorer/) · [Care area classification](https://martinblanco-aspe.github.io/home-health-network-explorer/classification.html) · [Methods & limits](https://martinblanco-aspe.github.io/home-health-network-explorer/methodology.html)
 
-Updated November 24, 2026. This dashboard describes care-related findings in CMS Quality, Certification and Oversight Reports (QCOR) citation records. It shows which requirements were cited, which care topics appear together, and the failure patterns reported within each primary care area. Hospice is maintained as a separate study; observations are not joined across studies.
+Updated December 02, 2026. This dashboard describes care-related findings in CMS Quality, Certification and Oversight Reports (QCOR) citation records. It shows which requirements were cited, which care topics appear together, and the failure patterns reported within each primary care area. Hospice is maintained as a separate study; observations are not joined across studies.
 
 ## Explore the dashboard
 
 - **Start here:** a short introduction to survey reports, deficiency tags and the data sources.
 - **Regulations & requirements:** a sunburst of source-cited regulation sections and requirement categories. Ray length shows distinct source agencies; shade compares citation counts within a regulation.
 - **Care area connections:** a network of care areas matched in the same summary. “Named together” shows shared citations; “Main → also named” shows the existing primary text label and other matches.
+- **Care area pathways:** a Sankey following main care area → care area named second → failure type. Click a care area or strand for counts, distinct agencies and an available source example.
 - **Care issue heatmap:** primary care area × primary failure type. Percentages use each care-area row total. Hover or click a care-area cell to preview or lock its row.
 - **Methods & limits:** source definitions, counts, year and survey-type tables, classification procedures and limitations.
 
 The multiple-year filter applies to the dashboard charts and examples. The standalone [classification explorer](https://martinblanco-aspe.github.io/home-health-network-explorer/classification.html) opens on **Care areas** and includes requirement-category and failure-type trees. Its direct link shows all years; open classification beneath the dashboard sunburst to use selected years.
+
+The December 2 release adds Care area pathways and larger, wrapped sunburst ray labels. The same year filter applies to all four charts.
 
 ## Data represented
 
@@ -56,6 +59,12 @@ Zero marginals do not create a link. Network layout uses D3 force-based position
 The lexical classification does not use embeddings, semantic similarity, topic-model training or inferred synonym expansion. AI assistance in developing rules and reviewing selected material is separate from classifying the complete corpus with those fixed rules. Computational consistency does not establish independent human or clinical validation.
 
 Inspect [the frozen citation rules](methods/citation_rules.py), [the study-specific classifier](methods/classify_summary.py), [classification versions and IDG decisions](methods/classification_contract.json), [requirement mapping](methods/requirement_mapping.csv), [label definitions](methods/label_definitions.json), and [aggregate data profile](methods/data_profile.json). The [classification explorer](https://martinblanco-aspe.github.io/home-health-network-explorer/classification.html) shows the words and phrases behind the labels. Home health additionally applies the disclosed [care-area amendment](methods/homehealth_care_area_rules.py); hospice retains its adopted IDG services assignments.
+
+## Care area pathways
+
+Each citation contributes once to main care area → care area named second → primary failure type. The second area is the earliest rule match other than the adopted primary, preserving sentence extraction, subject overrides, whole-statement fallback and study-specific amendments. Citations naming one care area, or none, stay under “No second care area.” Care areas below 0.5% of a current column are grouped for display. Sentence order does not mean clinical importance or cause; shared wording and quoted regulations can create pairs.
+
+The additive companion is `hha-care-area-pathways-v1.0`. Inspect the [registered definition](methods/pathways_definition.json), [ordering code](methods/second_care_area.py), and [aggregate reconciliation](validation/pathways_checks.json). No existing primary labels or failure types changed.
 
 ## Interpretation and limits
 

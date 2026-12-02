@@ -100,5 +100,17 @@
     "path": "src/scripts/016.js",
     "open": "<script>",
     "close": "</script>"
+  },
+  {
+    "token": "<!--QCOR_SCRIPT_17-->",
+    "path": "src/scripts/017.js",
+    "open": "<script>",
+    "close": "</script>"
+  },
+  {
+    "token": "<!--QCOR_SCRIPT_18-->",
+    "path": "src/scripts/018.js",
+    "open": "<script>",
+    "close": "</script>"
   }
 ]

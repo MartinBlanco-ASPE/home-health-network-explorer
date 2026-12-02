@@ -56,6 +56,7 @@
   else{const a=aggregate(selected),n=graphPayload(a),w=wordPayload(a,n),t=sunPayload(indices);const nd=clone(payloads.network.value),wd=clone(payloads.word.value);nd.studies[Y.study]=n;wd.studies[Y.study]=w;setPage('network',replaceData('network',nd));setPage('word',replaceData('word',wd));let sun=replaceData('sun',t);sun=sun.replace("sections=parents.map(p=>p.name.replace('§ ',''))",'sections='+JSON.stringify(Y.sections));const pairs=t.tree.children.reduce((n,p)=>n+p.children.length,0),families=new Set(t.tree.children.flatMap(p=>p.children.map(c=>c.name))).size;sun=sun.replace(/\d+ source-cited regulation sections and \d+ section-category connections spanning \d+ requirement categories\./,`${t.tree.children.length} source-cited regulation sections and ${pairs} section-category connections spanning ${families} requirement categories.`);setPage('sun',sun);}
   api.render();window[prefix+'_SANKEY_DETAIL']?.render();
   window.QCOR_RENDER_CLASSIFICATION_TREES?.();
+  window.QCOR_RENDER_CARE_AREA_PATHWAYS?.();
   const text=all?'All years':selected.join(', ');$('yearPickerLabel').textContent='Year: '+(all?text:selected.length>2?selected.length+' years selected':text);$('yearPickerLabel').title=text;$('yearStatus').textContent=fmt(indices.length)+' citation rows · '+fmt(agencies)+' distinct source agencies';
   methodNote.textContent='Selected years: '+text+'. The year filter applies to every chart and source example. Fixed full-corpus reference totals in these methods describe All years; selected-year counts appear with the charts.';
   for(const c of $('yearOptions').querySelectorAll('input'))c.checked=selected.includes(c.value);
@@ -71,6 +72,7 @@
  function mount(){
   const page=window.ISSUE_GRAPH.state.page;let target=null;
   if(page==='policy')target=$('careIssueHeatmapFrame').contentDocument?.querySelector('.filters');
+  if(page==='pathways')target=$('careAreaPathwaysFrame')?.contentDocument?.querySelector('.chart-actions');
   if(page==='classification')target=document.querySelector('#classificationPage .claude-network-heading');
   if(page==='regulations'||page==='network'){const frame=$(page==='regulations'?'regulationsFrame':'careAreaNetworkFrame');target=frame.contentDocument?.querySelector(page==='regulations'?'.heading':'.card-head .chart-actions');}
   if(!target){$('yearControlDock').append(control);return;}
@@ -80,7 +82,7 @@
   if(control.parentNode!==target){$('yearPicker').open=false;target.append(control);}
  }
  bindDocument(document);window.addEventListener('qcor-dashboard-page',mount);
- for(const id of ['regulationsFrame','careAreaNetworkFrame','careIssueHeatmapFrame'])$(id).addEventListener('load',mount);
+ for(const id of ['regulationsFrame','careAreaNetworkFrame','careIssueHeatmapFrame','careAreaPathwaysFrame'])$(id)?.addEventListener('load',mount);
  // Initial all-years render stays byte-for-byte on its adopted datasets.
  window.QCOR_SELECTED_YEARS=selected.slice();$('yearStatus').textContent=fmt(S.n)+' citation rows · '+fmt(S.nAgency)+' distinct source agencies';methodNote.textContent='Year selection applies to every visualization. All years is the default; the reference totals below describe the complete corpus.';
  window.QCOR_YEARS={apply,aggregate,graphPayload,wordPayload,sunPayload,get selected(){return selected.slice();},get rowIndices(){const s=new Set(selected.map(y=>S.years.indexOf(y)));return Array.from({length:S.n},(_,i)=>i).filter(i=>s.has(S.yr[i]));}};

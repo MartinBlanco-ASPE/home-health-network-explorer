@@ -18,5 +18,12 @@
   "care_rules_version": "hha-care-area-rules-v1.1",
   "amendment_id": "HH-P2-AMEND-2026-11-24-IDG",
   "amendment_rules_sha256": "53f311ef138b76924a7ba2dd6873e031d1dc46d619d875005c706d25c4215b32",
-  "idg_rule": "Home health retires hospice IDG as a care area. Team terms add care coordination; counseling adds patient education. Only former IDG primaries are selected again from remaining topic matches, with team-only coordination fallback. Hospice-only service words remain review flags."
+  "idg_rule": "Home health retires hospice IDG as a care area. Team terms add care coordination; counseling adds patient education. Only former IDG primaries are selected again from remaining topic matches, with team-only coordination fallback. Hospice-only service words remain review flags.",
+  "care_area_pathways": {
+    "version": "hha-care-area-pathways-v1.0",
+    "manifest_sha256": "ea3b45108365183e6e3a2d8c458c0925e15c639797d739a0dcf6a3e560449d9f",
+    "definition": "pathways_definition.json",
+    "ordering_code": "second_care_area.py",
+    "existing_primary_and_failure_labels_changed": false
+  }
 }

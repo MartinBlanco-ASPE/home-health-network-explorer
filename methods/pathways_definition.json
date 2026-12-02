@@ -1,0 +1,20 @@
+{
+  "version": "hha-care-area-pathways-v1.0",
+  "amendment_id": "HH-P2-AMEND-2026-12-02-PATHWAYS",
+  "measure_kind": "primary_care_second_named_primary_failure",
+  "none": "No second care area",
+  "definition": "Among distinct named care areas other than the adopted primary, choose the earliest frozen-rule match in the classification sentence, breaking ties by rule order then code. Preserve subject override, whole-statement fallback, and v1.1 amended-row positions. Fewer than two distinct named areas yields none.",
+  "ordering_module": "second_care_area.py",
+  "dependencies": {
+    "active_care_area_network": "hha-care-area-network-v1.1",
+    "active_care_area_rules": "hha-care-area-rules-v1.1",
+    "active_citation_sankey": "hha-citation-sankey-v1.1"
+  },
+  "limitations": [
+    "Sentence order is not importance or causation.",
+    "Shared rule wording can produce systematic pairs.",
+    "12 amended citations name team wording before the primary care area."
+  ],
+  "grouping": "Display only: care areas below 0.5% of each current column; special unmatched categories never grouped.",
+  "registered_ordering_module": "ordering.py"
+}
